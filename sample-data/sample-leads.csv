@@ -1,0 +1,11 @@
+lead_id,received_at,name,email,role,team_or_shop,channel,products,versions,quantity,needed_by,score,claude_summary,status
+L-0001,2026-12-01 09:14,Marcus Bell,marcus.bell@example.com,Coach,Pine Hollow Prep,Team sales,Composite shaft; Attack head 1,Men's,22,2027-02-15,Hot,Varsity coach outfitting 22 players before spring season,Quoted
+L-0002,2026-12-01 13:42,Dana Ruiz,dana.ruiz@example.com,Parent,,Online store,Carbon fiber shaft,Women's,1,2026-12-20,Cold,Parent shopping for a holiday gift and unsure of the player's position,New
+L-0003,2026-12-02 10:05,Tom Okafor,tom.okafor@example.com,Retailer,Stick and Stone Lacrosse Shop,Retail,Composite shaft; Mesh; Stringing kit,Men's and women's,60,2027-01-20,Hot,Specialty shop restocking shafts and stringing supplies before spring,New
+L-0004,2026-12-03 16:20,Lena Park,lena.park@example.com,Club director,North Shore Hawks Club,Team sales,Composite long pole; Defense head,Men's,8,2027-03-01,Warm,Club director pricing defense sticks for the summer team,Quoted
+L-0005,2026-12-04 08:47,Ava Lindqvist,ava.lindqvist@example.com,Player,,Online store,Goalie head,Women's,1,,Warm,College goalie comparing goalie heads,New
+L-0006,2026-12-05 11:30,Greg Moreau,greg.moreau@example.com,Coach,Maple Ridge Middle School,Team sales,Gloves; Elbow pads; Chest pads,Men's,30,2027-02-01,Hot,New program needs full protective sets for 30 players,Won
+L-0007,2026-12-06 19:02,Priya Shah,priya.shah@example.com,Parent,,Online store,Attack head 2,Men's,1,,Cold,Parent asking which head suits a youth attackman,Lost
+L-0008,2026-12-07 14:15,Jake Turner,jake.turner@example.com,Player,,Online store,Mesh; Stringing kit,Men's,3,2026-12-20,Warm,High school midfielder wants to string his own sticks,Quoted
+L-0009,2026-12-08 09:58,Maya Brooks,maya.brooks@example.com,Club director,Lakeshore Lightning,Team sales,Carbon fiber shaft; Midfield head,Women's,12,2027-04-15,Warm,Women's club comparing premium setups for summer,New
+L-0010,2026-12-09 12:33,Sam Whitfield,sam.whitfield@example.com,Retailer,Fieldline Sports Supply,Retail,Composite shaft; Gloves,Men's,10,2026-12-22,Hot,Retailer needs a quick restock before the holidays,New
