@@ -39,6 +39,16 @@ flowchart LR
     J -- yes --> K[Follow-up draft]
 ```
 
+## Screenshots
+
+| Website | Quote form |
+| --- | --- |
+| ![Homepage](docs/website.png) | ![Quote form](docs/quote-form.png) |
+| **Confirmation email** | **Quote draft in Gmail** |
+| ![Confirmation email](docs/confirmation-email.png) | ![Quote draft](docs/quote-draft.png) |
+| **CRM sheet** | **n8n run log** |
+| ![CRM sheet](docs/crm-sheet.png) | ![Execution log](docs/execution-log.png) |
+
 **Design choices**
 
 - **AI drafts, a person approves.** The confirmation goes out instantly, but quotes wait for a human, so the business gets speed without sending unchecked prices.
