@@ -303,7 +303,7 @@
         800,
         -128
       ],
-      "webhookId": "5126072d-c7ed-4ccd-aa13-5b922e4c1d87",
+      "webhookId": "YOUR-WEBHOOK-PATH",
       "credentials": {
         "gmailOAuth2": {
           "id": "okmdDAjwpr56L3yD",
@@ -374,7 +374,7 @@
         1472,
         -128
       ],
-      "webhookId": "d3a14137-9c98-4698-b366-5ffa89236e46",
+      "webhookId": "YOUR-WEBHOOK-PATH",
       "credentials": {
         "gmailOAuth2": {
           "id": "okmdDAjwpr56L3yD",
@@ -431,7 +431,7 @@
         1904,
         -256
       ],
-      "webhookId": "617699e4-656a-4f2a-af86-0cea477796ee",
+      "webhookId": "YOUR-WEBHOOK-PATH",
       "credentials": {
         "gmailOAuth2": {
           "id": "okmdDAjwpr56L3yD",
