@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapid's Lacrosse House | Gear built for the fast break</title>
+<meta name="description" content="Premium lacrosse shafts, heads and protective gear for players, teams and clubs. Request a quote. Demo project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230E2233'/%3E%3Cpath d='M9 9l11 11L9 31M17 9l11 11-11 11' fill='none' stroke='%231C8C8C' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M25 9l9 11-9 11' fill='none' stroke='%23F2652E' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --navy: #0E2233;
+    --navy-2: #16324A;
+    --teal: #1C8C8C;
+    --orange: #F2652E;
+    --orange-dark: #D9531F;
+    --white: #F5F2EC;
+    --ink: #0E2233;
+    --muted: #5B6B78;
+    --line: #DCD6CB;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+    font-weight: 800;
+    line-height: 1.02;
+    margin: 0 0 .4em;
+    letter-spacing: .01em;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(14,34,51,.96);
+    backdrop-filter: blur(6px);
+    color: var(--white);
+  }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .logo svg { width: 34px; height: 34px; flex: none; }
+  .logo .word { display: flex; flex-direction: column; line-height: 1; }
+  .logo .word b { font-family: "Barlow Condensed", sans-serif; font-style: italic; font-weight: 800; font-size: 24px; letter-spacing: .02em; }
+  .logo .word span { font-size: 9.5px; letter-spacing: .32em; font-weight: 600; opacity: .8; margin-top: 2px; }
+  nav a { text-decoration: none; font-weight: 500; font-size: 15px; margin-left: 22px; opacity: .85; }
+  nav a:hover { opacity: 1; }
+  nav .nav-link { display: none; }
+  @media (min-width: 720px) { nav .nav-link { display: inline; } }
+
+  .btn {
+    display: inline-block; border: 0; cursor: pointer;
+    font: 600 16px Inter, sans-serif;
+    padding: 14px 24px; border-radius: 999px; text-decoration: none;
+    transition: transform .12s ease, background .12s ease;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn-orange { background: var(--orange); color: #fff; }
+  .btn-orange:hover { background: var(--orange-dark); }
+  .btn-ghost { background: transparent; color: var(--white); box-shadow: inset 0 0 0 2px rgba(245,242,236,.5); }
+  .btn-ghost:hover { box-shadow: inset 0 0 0 2px var(--white); }
+  nav .btn { padding: 10px 18px; font-size: 14px; margin-left: 22px; opacity: 1; }
+
+  /* Hero */
+  .hero {
+    background: var(--navy);
+    color: var(--white);
+    position: relative; overflow: hidden;
+    padding: 72px 0 96px;
+  }
+  .hero::after {
+    /* stacked chevron "current" */
+    content: ""; position: absolute; right: -80px; top: 50%; transform: translateY(-50%);
+    width: 560px; height: 560px; opacity: .14; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 10l40 40-40 40' stroke='%231C8C8C'/%3E%3Cpath d='M35 10l40 40-40 40' stroke='%231C8C8C'/%3E%3Cpath d='M60 10l30 40-30 40' stroke='%23F2652E'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain;
+  }
+  @media (max-width: 640px) { .hero::after { opacity: .07; right: -220px; } }
+  .eyebrow { text-transform: uppercase; letter-spacing: .22em; font-size: 12px; font-weight: 600; color: var(--teal); margin-bottom: 14px; }
+  .hero .eyebrow { color: #5FC4C4; }
+  .hero h1 { font-size: clamp(48px, 9vw, 96px); font-style: italic; max-width: 12ch; }
+  .hero h1 em { color: var(--orange); font-style: italic; }
+  .hero p.sub { font-size: clamp(17px, 2.2vw, 20px); max-width: 34em; opacity: .88; margin: 0 0 30px; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; position: relative; z-index: 1; }
+
+  /* Sections */
+  section { padding: 76px 0; }
+  .section-head { max-width: 640px; margin-bottom: 36px; }
+  .section-head h2 { font-size: clamp(36px, 5vw, 52px); }
+  .section-head p { color: var(--muted); margin: 0; font-size: 17px; }
+
+  .steps { display: grid; gap: 18px; grid-template-columns: 1fr; counter-reset: step; }
+  @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .step::before {
+    counter-increment: step; content: "0" counter(step);
+    font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-style: italic;
+    font-size: 40px; color: var(--teal); display: block; line-height: 1; margin-bottom: 8px;
+  }
+  .step h3 { font-size: 26px; margin-bottom: .2em; }
+  .step p { margin: 0; color: var(--muted); }
+
+  /* Catalog */
+  #catalog { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+  .chip {
+    border: 1px solid var(--line); background: var(--white); color: var(--ink);
+    padding: 8px 16px; border-radius: 999px; font: 500 14px Inter, sans-serif; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--navy); color: var(--white); border-color: var(--navy); }
+  .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 620px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 960px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  .card {
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 22px;
+    display: flex; flex-direction: column; background: var(--white);
+  }
+  .card .cat { font-size: 12px; text-transform: uppercase; letter-spacing: .16em; color: var(--teal); font-weight: 600; }
+  .card h3 { font-size: 28px; margin: 6px 0 6px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15px; flex: 1; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+  .tag { font-size: 12px; font-weight: 500; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; }
+  .card .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .price { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 30px; }
+  .price.quote { font-size: 18px; font-weight: 600; color: var(--muted); font-family: Inter, sans-serif; }
+  .add {
+    border: 0; background: var(--navy); color: var(--white); cursor: pointer;
+    font: 600 14px Inter, sans-serif; padding: 10px 14px; border-radius: 999px; white-space: nowrap;
+  }
+  .add.added { background: var(--teal); }
+
+  /* Team band */
+  .team { background: var(--teal); color: #fff; }
+  .team .wrap { display: grid; gap: 24px; align-items: center; grid-template-columns: 1fr; }
+  @media (min-width: 820px) { .team .wrap { grid-template-columns: 1.4fr 1fr; } }
+  .team h2 { font-size: clamp(36px, 5vw, 52px); }
+  .team p { font-size: 18px; margin: 0; opacity: .95; }
+  .team .btn { justify-self: start; }
+  @media (min-width: 820px) { .team .btn { justify-self: end; } }
+
+  /* Form */
+  #quote { background: var(--white); }
+  form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; max-width: 760px; }
+  .fields { display: grid; gap: 18px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .fields { grid-template-columns: 1fr 1fr; } .full { grid-column: 1 / -1; } }
+  label, legend { display: block; font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+  .req { color: var(--orange-dark); }
+  input[type=text], input[type=email], input[type=number], input[type=date], select, textarea {
+    width: 100%; font: 16px Inter, sans-serif; color: var(--ink);
+    padding: 12px 14px; border: 1px solid #C9C2B5; border-radius: 10px; background: #fff;
+  }
+  input:focus, select:focus, textarea:focus { outline: 3px solid rgba(28,140,140,.35); border-color: var(--teal); }
+  textarea { min-height: 110px; resize: vertical; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  .radios { display: flex; gap: 10px; flex-wrap: wrap; }
+  .radios label, .checks label {
+    display: flex; align-items: center; gap: 8px; font-weight: 500; margin: 0;
+    border: 1px solid #C9C2B5; border-radius: 10px; padding: 10px 14px; cursor: pointer; background: #fff;
+  }
+  .radios input, .checks input { accent-color: var(--teal); width: 18px; height: 18px; }
+  .checks { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .checks { grid-template-columns: 1fr 1fr; } }
+  .checks label.disabled { opacity: .45; cursor: not-allowed; }
+  .checks small { color: var(--muted); font-weight: 400; margin-left: auto; font-size: 12px; }
+  .hint { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .error-text { color: #B3261E; font-size: 14px; margin-top: 6px; display: none; }
+  .invalid .error-text { display: block; }
+  /* Spam trap: hidden from people, visible to bots that fill every field */
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .submit-row { margin-top: 24px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .submit-row .btn[disabled] { opacity: .6; cursor: wait; }
+  .form-status { font-size: 14px; color: var(--muted); }
+  .thanks { display: none; background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 36px 28px; max-width: 760px; }
+  .thanks h3 { font-size: 40px; font-style: italic; }
+  .thanks p { margin: 0 0 8px; opacity: .9; }
+  .thanks .test-note { margin-top: 14px; font-size: 13px; color: #F7B08F; }
+
+  footer { background: var(--navy); color: var(--white); padding: 36px 0; font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between; }
+  footer a { opacity: .85; }
+  .demo-badge {
+    display: inline-block; background: var(--orange); color: #fff; font-weight: 700;
+    padding: 4px 10px; border-radius: 6px; letter-spacing: .04em; margin-right: 8px;
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Rapid's Lacrosse House home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 8l12 12L5 32" stroke="#1C8C8C"/>
+          <path d="M14 8l12 12-12 12" stroke="#5FC4C4"/>
+          <path d="M23 8l11 12-11 12" stroke="#F2652E"/>
+        </g>
+      </svg>
+      <span class="word"><b>RAPID'S</b><span>LACROSSE HOUSE</span></span>
+    </a>
+    <nav>
+      <a class="nav-link" href="#how">How it works</a>
+      <a class="nav-link" href="#catalog">Catalog</a>
+      <a class="btn btn-orange" href="#quote">Request a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Premium lacrosse gear</div>
+      <h1>Gear built for the <em>fast break.</em></h1>
+      <p class="sub">Premium shafts, heads and protective gear for players, teams and clubs. Tell us what you need and get a quote in your inbox, fast.</p>
+      <div class="ctas">
+        <a class="btn btn-orange" href="#quote">Request a quote</a>
+        <a class="btn btn-ghost" href="#catalog">See the catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How it works</div>
+        <h2>Three steps to your quote</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Pick your gear</h3><p>Browse shafts, heads, protective and stringing below.</p></div>
+        <div class="step"><h3>Request a quote</h3><p>Tell us who you're outfitting and when you need it.</p></div>
+        <div class="step"><h3>Get your quote</h3><p>You'll get a confirmation right away and a priced quote within 1 business day.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Catalog</div>
+        <h2>Built for speed</h2>
+        <p>Every piece is built for speed, from the first dodge to the last clear. Men's and women's versions where noted.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter the catalog">
+        <button class="chip" type="button" data-filter="All" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="Shafts" aria-pressed="false">Shafts</button>
+        <button class="chip" type="button" data-filter="Heads" aria-pressed="false">Heads</button>
+        <button class="chip" type="button" data-filter="Protective" aria-pressed="false">Protective</button>
+        <button class="chip" type="button" data-filter="Mesh and stringing" aria-pressed="false">Mesh and stringing</button>
+      </div>
+      <div class="grid" id="catalog-grid"></div>
+    </div>
+  </section>
+
+  <section class="team">
+    <div class="wrap">
+      <div>
+        <h2>Outfitting a team, club or shop?</h2>
+        <p>We price by roster size and turn quotes around within 1 business day. Add your roster size and needed-by date and we'll build the order around your season.</p>
+      </div>
+      <a class="btn btn-orange" href="#quote">Request a team quote</a>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Players, teams and shops</div>
+        <h2>Request a quote</h2>
+        <p>Takes about a minute. You'll get a confirmation email right away.</p>
+      </div>
+
+      <form id="quote-form" novalidate>
+        <div class="fields">
+          <div class="field">
+            <label for="name">Name <span class="req">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <div class="error-text">Please add your name.</div>
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <div class="error-text">Please add a valid email.</div>
+          </div>
+          <div class="field">
+            <label for="role">I am a... <span class="req">*</span></label>
+            <select id="role" name="role" required>
+              <option value="">Choose one</option>
+              <option>Player</option>
+              <option>Parent</option>
+              <option>Coach</option>
+              <option>Club director</option>
+              <option>Retailer</option>
+            </select>
+            <div class="error-text">Please choose one.</div>
+          </div>
+          <div class="field">
+            <label for="team">Team, club or shop</label>
+            <input id="team" name="team" type="text" autocomplete="organization">
+          </div>
+
+          <fieldset class="field full" id="versions-field">
+            <legend>Men's or women's <span class="req">*</span></legend>
+            <div class="radios">
+              <label><input type="radio" name="versions" value="Men's" required> Men's</label>
+              <label><input type="radio" name="versions" value="Women's"> Women's</label>
+            </div>
+            <div class="error-text">Please choose men's or women's.</div>
+          </fieldset>
+
+          <fieldset class="field full" id="products-field">
+            <legend>Products <span class="req">*</span></legend>
+            <div class="checks" id="product-checks"></div>
+            <div class="error-text">Please pick at least one product.</div>
+          </fieldset>
+
+          <div class="field">
+            <label for="quantity">Quantity or roster size <span class="req">*</span></label>
+            <input id="quantity" name="quantity" type="number" min="1" max="999" inputmode="numeric" required>
+            <div class="error-text">Please add a number of 1 or more.</div>
+          </div>
+          <div class="field">
+            <label for="needed_by">Needed by</label>
+            <input id="needed_by" name="needed_by" type="date">
+          </div>
+
+          <div class="field full">
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" name="message" placeholder="Season start, colors, stringing preferences, sizes..."></textarea>
+          </div>
+
+          <!-- Hidden spam trap: people never see this field. Bots that fill every field get caught. -->
+          <div class="trap" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="submit-row">
+          <button class="btn btn-orange" type="submit" id="submit-btn">Send my quote request</button>
+          <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+
+      <div class="thanks" id="thanks" role="status" aria-live="polite" tabindex="-1">
+        <h3>Thanks, you're in.</h3>
+        <p>Check your inbox for a confirmation. We'll send your quote within 1 business day.</p>
+        <p class="test-note" id="test-note" hidden>Test mode: the n8n webhook URL isn't set yet, so nothing was sent. Open the browser console to see the data the form would send.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><span class="demo-badge">Demo project</span> Rapid's Lacrosse House is a fictional brand. No real orders are taken.</div>
+    <div><a href="mailto:support.rpdlh@gmail.com">support.rpdlh@gmail.com</a></div>
+  </div>
+</footer>
+
+<script>
+  /* =================================================================
+     N8N WEBHOOK URL  (Phase 2)
+     Replace the text in quotes with your n8n Webhook node's
+     Production URL, for example:
+     "https://rpdlh.app.n8n.cloud/webhook/quote-request"
+     Until then the form runs in test mode and sends nothing.
+     ================================================================= */
+  const WEBHOOK_URL = "https://rpdlh.app.n8n.cloud/webhook/quote-request";
+
+  /* Catalog: names must match the Catalog tab in the CRM sheet exactly,
+     so the quote step can look up prices. Leave price as null for "Price on quote". */
+  const CATALOG = [
+    { name: "Carbon fiber shaft",  category: "Shafts",     position: "Attack, midfield", versions: "Men's and women's", price: 180,  blurb: "Our lightest shaft. Stiff, quick and made for attack and midfield." },
+    { name: "Composite shaft",     category: "Shafts",     position: "Attack, midfield", versions: "Men's and women's", price: 150,  blurb: "Carbon feel with extra flex and grip, at a lower price." },
+    { name: "Composite long pole", category: "Shafts",     position: "Defense",          versions: "Men's only",        price: 200,  blurb: "Full-length composite pole with the reach and strength defense needs." },
+    { name: "Attack head 1",       category: "Heads",      position: "Attack",           versions: "Men's and women's", price: null, blurb: "Narrow face and a low channel for tight handles and quick release." },
+    { name: "Attack head 2",       category: "Heads",      position: "Attack",           versions: "Men's and women's", price: null, blurb: "Slightly wider face that forgives on catches and still shoots hard." },
+    { name: "Midfield head",       category: "Heads",      position: "Midfield",         versions: "Men's and women's", price: null, blurb: "Balanced shape for ground balls, transition and shooting on the run." },
+    { name: "Defense head",        category: "Heads",      position: "Defense",          versions: "Men's and women's", price: null, blurb: "Wide, stiff head for checks, picks and long clears." },
+    { name: "Goalie head",         category: "Heads",      position: "Goalie",           versions: "Men's and women's", price: null, blurb: "Big, light frame with a deep scoop for clean outlets." },
+    { name: "Gloves",              category: "Protective", position: "",                 versions: "Men's only",        price: 125,  blurb: "Lightweight padding with a flexible thumb for full stick control." },
+    { name: "Elbow pads",          category: "Protective", position: "",                 versions: "Men's only",        price: 90,   blurb: "Low-profile protection that moves with your shot." },
+    { name: "Chest pads",          category: "Protective", position: "",                 versions: "Men's only",        price: 100,  blurb: "Light, breathable chest and shoulder protection." },
+    { name: "Mesh",                category: "Mesh and stringing", position: "",         versions: "",                  price: null, blurb: "Performance mesh that holds its shape in rain and cold." },
+    { name: "Stringing kit",       category: "Mesh and stringing", position: "",         versions: "",                  price: null, blurb: "Mesh, sidewall and shooters, ready for your stringer." }
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const mensOnly = p => p.versions === "Men's only";
+
+  // ---- Catalog cards ----
+  const grid = document.getElementById("catalog-grid");
+  grid.innerHTML = CATALOG.map(p => `
+    <article class="card" data-category="${esc(p.category)}">
+      <div class="cat">${esc(p.category)}</div>
+      <h3>${esc(p.name)}</h3>
+      <p>${esc(p.blurb)}</p>
+      <div class="meta">
+        ${p.position ? `<span class="tag">${esc(p.position)}</span>` : ""}
+        <span class="tag">${esc(p.versions || "All")}</span>
+      </div>
+      <div class="row">
+        ${p.price != null ? `<span class="price">$${p.price}</span>` : `<span class="price quote">Price on quote</span>`}
+        <button class="add" type="button" data-product="${esc(p.name)}">Add to quote</button>
+      </div>
+    </article>`).join("");
+
+  document.querySelectorAll(".chip").forEach(chip => chip.addEventListener("click", () => {
+    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === chip));
+    const f = chip.dataset.filter;
+    grid.querySelectorAll(".card").forEach(card => {
+      card.hidden = !(f === "All" || card.dataset.category === f);
+    });
+  }));
+
+  // ---- Product checkboxes in the form ----
+  const checks = document.getElementById("product-checks");
+  checks.innerHTML = CATALOG.map(p => `
+    <label for="p-${slug(p.name)}" data-mens-only="${mensOnly(p)}">
+      <input type="checkbox" id="p-${slug(p.name)}" name="products" value="${esc(p.name)}">
+      ${esc(p.name)}
+      ${mensOnly(p) ? `<small>Men's only</small>` : ""}
+    </label>`).join("");
+
+  // "Add to quote" on a card ticks the product and jumps to the form
+  grid.addEventListener("click", e => {
+    const btn = e.target.closest(".add");
+    if (!btn) return;
+    const box = document.getElementById("p-" + slug(btn.dataset.product));
+    if (box && !box.disabled) box.checked = true;
+    btn.textContent = "Added";
+    btn.classList.add("added");
+    document.getElementById("quote").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Women's selected: men's-only products can't be picked
+  document.querySelectorAll('input[name="versions"]').forEach(r => r.addEventListener("change", () => {
+    const womens = document.querySelector('input[name="versions"]:checked')?.value === "Women's";
+    checks.querySelectorAll('label[data-mens-only="true"]').forEach(l => {
+      const box = l.querySelector("input");
+      box.disabled = womens;
+      if (womens) box.checked = false;
+      l.classList.toggle("disabled", womens);
+    });
+  }));
+
+  // Needed-by date can't be in the past
+  document.getElementById("needed_by").min = new Date().toISOString().slice(0, 10);
+
+  // ---- Submit ----
+  const form = document.getElementById("quote-form");
+  const status = document.getElementById("form-status");
+  const submitBtn = document.getElementById("submit-btn");
+
+  function setInvalid(el, bad) { el.closest(".field").classList.toggle("invalid", bad); return !bad; }
+
+  function validate() {
+    let ok = true;
+    const name = form.elements["name"].value.trim();
+    const email = form.email.value.trim();
+    const qty = Number(form.quantity.value);
+    ok = setInvalid(form.elements["name"], !name) && ok;
+    ok = setInvalid(form.email, !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) && ok;
+    ok = setInvalid(form.role, !form.role.value) && ok;
+    ok = setInvalid(document.querySelector('input[name="versions"]'), !form.querySelector('input[name="versions"]:checked')) && ok;
+    ok = setInvalid(checks.querySelector("input"), !checks.querySelector("input:checked")) && ok;
+    ok = setInvalid(form.quantity, !(Number.isInteger(qty) && qty >= 1)) && ok;
+    return ok;
+  }
+
+  function showThanks(testMode) {
+    form.style.display = "none";
+    document.getElementById("test-note").hidden = !testMode;
+    const t = document.getElementById("thanks");
+    t.style.display = "block";
+    t.focus();
+  }
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!validate()) {
+      status.textContent = "Please fix the highlighted fields.";
+      form.querySelector(".invalid input, .invalid select")?.focus();
+      return;
+    }
+
+    // Spam trap filled in: act like it worked, send nothing
+    if (form.website.value) { showThanks(false); return; }
+
+    const data = new URLSearchParams({
+      name: form.elements["name"].value.trim(),
+      email: form.email.value.trim(),
+      role: form.role.value,
+      team: form.team.value.trim(),
+      versions: form.querySelector('input[name="versions"]:checked').value,
+      products: [...checks.querySelectorAll("input:checked")].map(b => b.value).join(", "),
+      quantity: form.quantity.value,
+      needed_by: form.needed_by.value,
+      message: form.message.value.trim(),
+      website: form.website.value,          // spam trap, should always be empty
+      submitted_at: new Date().toISOString(),
+      source: "website quote form"
+    });
+
+    if (!WEBHOOK_URL.startsWith("https://")) {
+      console.log("TEST MODE: this is what the form would send to n8n:", Object.fromEntries(data));
+      showThanks(true);
+      return;
+    }
+
+    submitBtn.disabled = true;
+    status.textContent = "Sending...";
+    try {
+      // Sent as a simple form post so the browser doesn't need extra CORS setup
+      await fetch(WEBHOOK_URL, { method: "POST", body: data, mode: "no-cors" });
+      showThanks(false);
+    } catch (err) {
+      console.error(err);
+      status.textContent = "Something went wrong. Please try again, or email support.rpdlh@gmail.com.";
+      submitBtn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
